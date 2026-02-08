@@ -1,0 +1,1 @@
+As a student, i want Ai to automatically adjust my alarm based on my schedule and sleep pattern. So that i can wakeup the best time without being late or tired.
